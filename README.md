@@ -1,16 +1,19 @@
 # receipts_table
 
-A new Flutter project.
+A Flutter demo of a custom receipts table from an inventory management app I worked on. It is a paginated, editable table with columns for account code, account name, line note, debit, credit and year, and new rows can be added from the table.
 
-## Getting Started
+Live demo: https://tonyolori.github.io/flutter-receipts-table/
 
-This project is a starting point for a Flutter application.
+## Run
 
-A few resources to get you started if this is your first Flutter project:
+```bash
+flutter pub get
+flutter run -d chrome
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+The paginated table itself is a modified copy of Flutter's `PaginatedDataTable`, in `lib/paginated/`.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Related repos
+
+- [receipts_table_dart](https://github.com/tonyolori/receipts_table_dart): the same Dart files on their own
+- [flutter-receipts-table](https://github.com/tonyolori/flutter-receipts-table): the built web version behind the live demo
